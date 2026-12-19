@@ -7,6 +7,12 @@ terraform {
       version = "5.50.0"
     }
   }
+  backend "s3" {
+    bucket       = "iac-orchestrator-state-347267726584"
+    key          = "basic/ec2/security_group/terraform.tfstate"
+    region       = "us-west-1"
+    use_lockfile = true
+  }
 }
 
 provider "aws" {
