@@ -20,6 +20,7 @@ provider "aws" {
 }
 
 resource "aws_security_group" "this" {
+  name        = "allow_tls"
 }
 
 resource "aws_vpc_security_group_ingress_rule" "this" {
